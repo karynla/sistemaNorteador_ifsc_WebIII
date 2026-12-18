@@ -8,7 +8,7 @@ function consultarVeiculosAjax() {
   const ajax = new XMLHttpRequest();
 
   // 2. Define método, arquivo PHP no servidor e comunicação assíncrona (true)
-  ajax.open("GET", "listar-veiculos.php", true);
+  ajax.open("GET", "php/listar-veiculos.php", true);
 
   // 3. Trata o retorno quando a requisição for concluída
   ajax.onload = function () {
